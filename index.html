@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mundo da Pesca</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Mundo da Pesca</h1>
+  <p>Dicas e curiosidades sobre pesca</p>
+
+  <!-- Navegação principal com wai-aria-->
+  <nav aria-label="Navegação principal">
+    <a href="#inicio">Início</a>
+    <a href="#tipos">Tipos</a>
+    <a href="#extra">Curiosidades</a>
+  </nav>
+</header>
+
+<main id="inicio">
+
+  <!-- Hero section com destaque... -->
+  <section class="hero" aria-labelledby="hero-title">
+    <h2 id="hero-title">A pesca como paixão</h2>
+    <p>Contato com a natureza e momentos de tranquilidade.</p>
+  </section>
+
+  <!-- cards personalizados -->
+  <section id="tipos" class="cards" aria-label="Tipos de pesca">
+
+    <article class="card">
+      <img src="images/artificial.jpg" alt="Iscas Artificiais">
+      <h3>Iscas Artificiais</h3>
+      <p>Conheça Modelos</p>
+      <button aria-label="Saiba mais sobre Iscas Artificiais">Saiba mais</button>
+    </article>
+
+    <article class="card">
+      <img src="images/camarao.jpeg" alt="Iscas Naturais">
+      <h3>Iscas Naturais</h3>
+      <p>Tipos e Quais Usar.</p>
+      <button aria-label="Saiba mais sobre Iscas Naturais">Saiba mais</button>
+    </article>
+
+    <article class="card">
+      <img src="images/sub.jpg" alt="Pesca Sub">
+      <h3>Pesca Sub</h3>
+      <p>Equipamentos e Riscos</p>
+      <button aria-label="Saiba mais sobre Pesca Sub">Saiba mais</button>
+    </article>
+
+  </section>
+
+  <!-- Aside explicativa -->
+  <aside id="extra" aria-label="Curiosidade sobre pesca">
+    <p>Pesca é a extração de organismos aquáticos, do meio onde se desenvolveram para diversos fins, alimentação, recreação, ornamentação ou fins industriais, incluindo rações e produção de substâncias de interesse para a saúde.</p>
+  </aside>
+
+</main>
+
+<!-- rodapé -->
+<footer>
+  <p>© 2025 Mundo da Pesca</p>
+</footer>
+
+</body>
+</html>
